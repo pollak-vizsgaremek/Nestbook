@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<html>
+	<head>
+		<title>Vendégkönyv sablon</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="stylesheet" href="style-guestbook-base.css">
+		<link rel="stylesheet alternate" href="style-guestbook-base.css" title="Default">
+		<link rel="stylesheet alternate" href="style-guestbook-custom_1.css" title="1">
+		<link rel="stylesheet alternate" href="style-guestbook-custom_2.css" title="2">
+		<link rel="stylesheet alternate" href="style-guestbook-custom_3.css" title="3">
+	</head>
+	<body>
+		<header>
+			<h1 id="title"></h1>
+			<h2 id="subtitle"></h2>
+		</header>
+
+		<main>
+			<section id="post-box">
+				<input type="text" placeholder="Név *" required><br>
+				<input type="text" placeholder="E-mail"><br>
+				<input type="text" placeholder="Weboldal"><br>
+				<textarea placeholder="Megjegyzés… *" required></textarea><br>
+				
+				<button>Küldés</button>
+			</section>
+
+			<section id="comments">
+				<div class="comment" id="1">
+					<p class="comment-date"><a href="#1">2026 Augusztus 17, 14:47</a></p>
+					<p class="comment-name">Anonymous</p>
+					<p class="comment-email">Example e-mail</p>
+					<p class="comment-website"><a href="">Example website</a></p>
+					
+					<div class="comment-text">
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse euismod augue ullamcorper posuere interdum. Ut aliquam est eget urna blandit ultrices. In quis varius nisi. Donec vitae dignissim felis. In molestie eros ac nisi aliquam, id aliquam eros lacinia. Duis imperdiet urna vitae purus porta, nec dictum metus iaculis. Aenean vel luctus enim, at dignissim felis. Curabitur gravida, nulla nec consequat tincidunt, ipsum leo sagittis tellus, eu venenatis orci purus a lorem. Mauris ut sapien tincidunt eros rutrum pulvinar a et purus. Nulla ut tellus mollis neque suscipit cursus et eget lacus. </p>
+						<p>Curabitur consectetur urna molestie magna sagittis, ac ornare arcu ultrices. Mauris pharetra condimentum ultricies. Quisque et risus at turpis fringilla consectetur in eu arcu. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Aenean luctus ligula vel dui sollicitudin pretium. Integer sed neque eget enim pretium pulvinar quis ut justo. Nullam non imperdiet nulla, nec placerat arcu. Mauris quis velit euismod, mollis ligula non, volutpat urna. Maecenas at laoreet lacus. Morbi blandit eget tellus nec rhoncus. Suspendisse potenti. Maecenas est lectus, sagittis nec vehicula a, fringilla in nulla. </p>
+					</div>
+				</div>
+
+				<div class="comment" id="2">
+					<p class="comment-date"><a href="#2">2026 Augusztus 17, 16:27</a></p>
+					<p class="comment-name">Anonymous</p>
+					<p class="comment-email">Example e-mail</p>
+					<p class="comment-website"><a href="">Example website</a></p>
+					
+					<div class="comment-text">
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque convallis est cursus est gravida consequat. Duis lobortis finibus diam, eu maximus turpis convallis eu. Sed ante risus, cursus eget fringilla vitae, rhoncus ac neque. Mauris gravida, felis ut sodales porttitor, ipsum sapien ornare tellus, ut interdum nibh leo at turpis. Donec varius semper augue, at vestibulum orci ullamcorper quis. Etiam porta non purus in volutpat. Ut dictum vel nisl non iaculis. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam vitae tempor risus. Duis gravida, lectus nec sollicitudin imperdiet, tellus nunc ornare elit, quis pretium quam dolor vitae purus. </p>
+					</div>
+				</div>
+
+			</section>
+
+			<footer>
+				<p>Powered by <a href="">Nestbook</a></p>
+			</footer>
+		</main>
+	</body>
+</html>

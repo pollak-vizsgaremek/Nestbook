@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+
+<html>
+	<head>
+		<title>Nestbook</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link href="../style.css" rel="stylesheet" type="text/css">
+	</head>
+	<body>
+		<header><img src="../data/logo.svg"></header>
+		
+		<nav>
+			<ul>
+				<li><a href="../index.html"><b>Home</b></a></li>
+				<li><a href="../about.html">About</a></li>
+				<li><a href="../settings.html" class="hide-for-guest">Settings</a></li>
+				<li><a href="../register.html" class="hide-for-user">Register</a></li>
+				<li><a href="../login.html" class="hide-for-user">Login</a></li>
+				<li><a href="../logout.html" class="hide-for-guest">Logout</a></li>
+			</ul>
+		</nav>
+		
+		<div id="wrap">
+			<div id="sidebar">
+				<ul>
+					<li><b>Account settings</b></li>
+					<li><a href="info.html">Account information</a></li>
+					<li><a href="username.html">Change username</a></li> 
+					<li><a href="email.html">Change e-mail</a></li> 
+					<li><a href="password.html">Change password</a></li> 
+					<li><a href="blocks.html">Blocked users</a></li>
+					<li><a href="delete.html">Delete account</a></li>
+
+					<li><b>Guestbook settings</b></li>
+					<li>
+						<select id="guestbookselector">
+							<option>XYZ</option>
+							<option>Rachel</option>
+							<option>Matrixbook</option>
+							<option>Guestbook with long name</option>
+						</select>
+					</li>
+					<li><a href="guestbooks.html">Manage guestbooks</a></li>
+					<li><a href="appearance.html">Edit appearance</a></li>
+					<li><a href="filter.html">Word filter settings</a></li>
+					<li><a href="messages.html">Review messages</a></li>
+					<li><a href="other.html">Other settings</a></li>
+				</ul>
+			</div>
+			<main>
+				<h1>Review messages</h1>
+
+				<form class="settings">
+
+					<div class="comment" id="1">
+						<p class="comment-date"><a href="#1">2026 Augusztus 17, 14:47</a></p>
+						<p class="comment-name">Anonymous</p>
+						<p class="comment-email">Example e-mail</p>
+						<p class="comment-website"><a href="">Example website</a></p>
+						
+						<div class="comment-text">
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse euismod augue ullamcorper posuere interdum. Ut aliquam est eget urna blandit ultrices. In quis varius nisi. Donec vitae dignissim felis. In molestie eros ac nisi aliquam, id aliquam eros lacinia. Duis imperdiet urna vitae purus porta, nec dictum metus iaculis. Aenean vel luctus enim, at dignissim felis. Curabitur gravida, nulla nec consequat tincidunt, ipsum leo sagittis tellus, eu venenatis orci purus a lorem. Mauris ut sapien tincidunt eros rutrum pulvinar a et purus. Nulla ut tellus mollis neque suscipit cursus et eget lacus. </p>
+							<p>Curabitur consectetur urna molestie magna sagittis, ac ornare arcu ultrices. Mauris pharetra condimentum ultricies. Quisque et risus at turpis fringilla consectetur in eu arcu. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Aenean luctus ligula vel dui sollicitudin pretium. Integer sed neque eget enim pretium pulvinar quis ut justo. Nullam non imperdiet nulla, nec placerat arcu. Mauris quis velit euismod, mollis ligula non, volutpat urna. Maecenas at laoreet lacus. Morbi blandit eget tellus nec rhoncus. Suspendisse potenti. Maecenas est lectus, sagittis nec vehicula a, fringilla in nulla. </p>
+						</div>
+						<p><a href="">Reply</a> <a href="">Edit</a> <a href="">Hide</a> <a href="">Delete</a> <a href="">Block</a></p>
+					</div>
+				<div class="comment" id="1">
+					<p class="comment-date"><a href="#1">2026 Augusztus 17, 14:47</a></p>
+					<p class="comment-name">Anonymous</p>
+					<p class="comment-email">Example e-mail</p>
+					<p class="comment-website"><a href="">Example website</a></p>
+					
+					<div class="comment-text">
+						<p>Lorem ipsum all the way</p>
+					</div>
+					<p><a href="">Reply</a> <a href="">Edit</a> <a href="">Hide</a> <a href="">Delete</a> <a href="">Block</a></p>
+				</div>
+				</form>
+			</main>
+		</div>
+		
+		<footer>
+			<p>Footer Text</p>
+		</footer>
+	</body>
+</html>

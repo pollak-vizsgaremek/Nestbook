@@ -1,0 +1,27 @@
+body {
+	background-color: black;
+	width: 60%;
+}
+
+#title {
+	font-family: "Courier New", monospace;
+	font-size: 36px;
+	color: green;
+}
+
+#subtitle {
+	font-family: "Courier New", monospace;
+	font-size: 32px;
+	color: green
+}
+
+#title:after { content: "Matrixbook"; }
+#subtitle:after { content: ""; }
+
+.comment {
+	font-family: "Courier New", monospace;
+	font-size: 16px;
+	color: green;
+	background-color: black;
+	border: 1px solid green;
+}

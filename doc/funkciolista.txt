@@ -1,0 +1,22 @@
+Nestbook funkciók (- szükséges, + opcionális):
+
+- Felhasználói fiókok létrehozása (id, szerepkör, név, email, jelszó, (+)leírás, (+)regisztráció dátuma, (+)blokkolt felhasználók listája)
+- Név változtatás
+- E-mail változtatás
+- Jelszó változtatás
++ Leírás változtatás
+- Belépés a fiókba
+- Kilépés a fiókból
+- Fiók törlése
++ Blokklista, más felhasználók blokkolása
+
+- Vendégkönyvek létrehozása (max 3) (id, név, beállítások tábla FK, stílus tábla FK)
+- Vendégkönyvek törlése
+- Vendégkönyvek beállításainak szerkesztése (id, anon kommentek?, (+)szószűrők használata, stb.)
++ Szószűrő
+- Vendégkönyvek stílusának szerkesztése (id, cím, alcím, színek, stb.)
+
+- Kommentek írása a vendégkönyvekbe (id, név, tartalom, email, weboldal link, látható-e, válasz)
+- Kommentek elrejtése és megjelenítése (vendégkönyv tulajdonos által)
+- Kommentek törlése (vendégkönyv tulajdonos által)
+- Kommentekre válaszolás (vendégkönyv tulajdonos által) (1 kommentre 1 válasz)

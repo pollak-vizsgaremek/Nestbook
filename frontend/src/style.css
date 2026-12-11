@@ -1,0 +1,207 @@
+* {
+	margin: 0px;
+	padding: 0px;
+}
+
+body {
+	font-family: "Times New Roman", serif;
+	font-size: 18px;
+	line-height: 1.25;
+	max-width: 90%;
+	background-color: lightgray;
+	margin: 0 auto;
+}
+
+header {
+	background-image: linear-gradient(to bottom, white, #57bec4);
+	text-align: right;
+	margin-bottom: -40px;
+}
+
+nav {
+	background-image: linear-gradient(to bottom, #57bec4, #135e79);
+	min-height: 40px;
+	margin-bottom: 10px;
+}
+
+nav ul {
+	margin-right: 10%;
+}
+
+nav li {
+	display: inline-block;
+	font-size: 1.5em;
+	font-style: italic;
+	padding: 3px 10px;
+}
+
+nav a {
+	text-decoration: none;
+	color: white;
+	padding-top: 1px;
+}
+
+nav a:hover {
+	color: lightblue;
+}
+
+#wrap {
+	display: flex;
+	flex-direction: row;
+}
+
+#sidebar {
+	background-color: #ddf2f2;
+	padding: 0 1%;
+}
+
+#sidebar ul {
+	margin-top: 15px;
+}
+
+#sidebar li {
+	list-style: none;
+	padding: 3px 5px;
+}
+
+#sidebar a {
+	text-decoration: none;
+}
+
+main {
+	background-color: white;
+	padding: 10px;
+	flex-grow: 1;
+}
+
+main p {
+	margin-bottom: 10px;
+	text-align: justify;
+}
+
+.secondary {
+	font-size: 16px;
+	color: #135e79;
+	font-style: italic;
+}
+
+footer {
+	background-image: linear-gradient(to bottom, #57bec4, #135e79);
+	font-style: italic;
+	text-align: center;
+	color: white;
+}
+
+.settings {
+	margin: 15px 25px;
+	padding: 5px 10px;
+	border: 1px solid silver;
+	background-color: #f9f9f9;
+}
+
+.settings b, .settings ul span {
+	min-width: 25%;
+}
+
+.settings b {
+	display: inline-block;
+}
+
+.settings li {
+	display: table-row;
+	list-style: none;
+}
+
+.settings li span, .settings li a {
+	display: table-cell;
+	padding-right: 5px;
+}
+
+.settings select {
+	width: 187px;
+}
+
+.settings input[type=color]{
+	height: 27px;
+	width: 187px;
+}
+
+.settings section {
+	display: table;
+	width: 100%;
+}
+
+.settings section div {
+	display: table-cell;
+	width: 50%;
+}
+
+h2, h3 {
+	font-style: italic;
+}
+
+#guestbookselector {
+	width: 150px;
+	border-radius: 0px;
+	border: 0;
+	background-color: inherit;
+	font-family: "Times New Roman", serif;
+	font-size: 18px;
+}
+
+form {
+	margin: 20px 20px;
+}
+
+form div {
+	margin: 5px 0;
+}
+
+form label {
+	display: inline-block;
+	width: 150px;
+}
+
+button {
+	padding: 0 5px;
+}
+
+button.bigbutton {
+	color: white;
+	font-weight: bold;
+	padding: 10px 25px;
+	background-image: linear-gradient(to bottom, #57bec4, #135e79);
+	box-shadow: 0px 0px 5px 0px gray;
+}
+
+.comment {
+	border: 1px solid black;
+	padding: 5px;
+	margin-bottom: 10px;
+}
+
+.comment p {
+	margin: 0;
+}
+
+.comment-name {
+	font-weight: bold;
+}
+
+.comment-date {
+	display: inline-block;
+	float: right;
+}
+
+.comment-email, .comment-website {
+	font-size: smaller;
+}
+
+.comment-text{
+	margin-top: 10px;
+	text-align: justify;
+}
+
+.comment-text p {
+	margin-bottom: 10px;
+}

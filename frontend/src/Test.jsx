@@ -14,17 +14,18 @@ export default function Test() {
 
     useEffect(() => {
     getDBText();
-    }, []); //Ha van [] lefut az elején egyszer, ha nincs akkor folyton lefut
+    }, []);
 
   function patchDBText() {
-    (fetch("http://localhost:3300/test"),
+    console.log("aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa")
+    fetch("http://localhost:3300/test",
       {
         method: "PATCH",
         headers: {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          text
+          text : dbtext
         }),
       });
   }
@@ -36,6 +37,7 @@ export default function Test() {
             <input type="text" onChange={(e) => setDBText(e.target.value)}></input><br></br>
             <button style={{backgroundColor: "lightgreen"}} onClick={getDBText}>GET</button>
             <button style={{backgroundColor: "pink"}} onClick={patchDBText}>PATCH</button><br></br>
+            <p>Current value: <span>{dbtext.text}</span></p>
         </main>
       </div>
     );
